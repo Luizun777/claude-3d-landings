@@ -1,0 +1,30 @@
+# deps / build
+node_modules/
+dist/
+.vite/
+
+# env & logs
+.env
+.env.*
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# media de prueba (nunca subir videos)
+*.mp4
+*.mov
+*.webm
+
+# inputs por-proyecto (cada landing trae los suyos)
+assets/input/*
+!assets/input/.gitkeep
+!assets/input/README.md
+
+# salidas por-proyecto
+docs/brief.md
+docs/research.md
+docs/ART-DIRECTION.md
